@@ -75,4 +75,38 @@ Git/GitHub 연동이 자유자재로 안되서 진유림님의 인프런강의
 * StringTokenizer ?
 * throws IOException ?
 
-## DAY6
+# WEEK2
+## DAY1
+랜덤뽑기 미션을 구현해봤는데 예외처리를 못했었고 IntelliJ에서 밑줄친 부분들이 있으면 넘어가지 말고 살펴보라는 피드백을 받았다.
+
+* Local variable is redundant
+
+작성한 코드에 밑줄이 많았고 눌러보면 다 적혀있었다. 로컬변수를 사용하지 않고도 더 간단하게 코드를 짤 수 있었다.
+
+* 예외처리(Exception handling)
+
+프로그램 실행 시 발생할 수 있는 예외의 발생에 대비해 코드를 작성하는 것
+
+Exception 클래스가 모든 예외의 최고조상이다. 예외 클래스를 두 그룹으로 나눈다면 Exception 클래스와 RuntimeException 클래스로 나눈다.
+
+Try - Catch문
+```
+try { //예외가 발생할 가능성 있는 문장 넣음
+} catch (Exception1 e) { //Exception1이 발생할 경우, 처리하기 위한 문장 적음
+} catch (ArithmeticException a) {
+}
+```
+
+* throws 사용해서 메서드에 예외 선언
+
+메소드를 사용하기 위해 어떤 예외들이 처리되어야 하는지 알 수 있다.
+
+```
+void method() throws Exception1, Exception2, ... {
+      //메서드 내용
+}
+```
+## DAY2
+
+
+

@@ -107,6 +107,10 @@ void method() throws Exception1, Exception2, ... {
 }
 ```
 ## DAY2
+수업들은 내용 생각해보면서 호눅스 랜덤뽑기 따라코딩
+ 
+final 제어자 : 상수(constant)는 값을 저장할 수 있는 공간이지만 변수와 달리 한번 값을 저장하면 다른 값으로 변경불가
+
 
 
 

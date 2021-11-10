@@ -113,7 +113,7 @@ final 제어자 : 상수(constant)는 값을 저장할 수 있는 공간이지�
 
 
 ## DAY3
-StringTokenizer : 문자열을 지정한 구분자로 쪼개주는 클래스 StringTokenizer(문자열변수, 구분자, true/false)
+* StringTokenizer : 문자열을 지정한 구분자로 쪼개주는 클래스 StringTokenizer(문자열변수, 구분자, true/false)
 
 3번째 인수에 true가 오면 구분자도 토큰으로 취급, false는 생략가능
 

@@ -120,3 +120,5 @@ final 제어자 : 상수(constant)는 값을 저장할 수 있는 공간이지�
 * InputStream은 바이트 단위로 데이터를 처리
 * InputStreamReader는 char 단위로 데이터를 처리하도록 중개역할
 * BufferedReader는 Stream에 Buffer를 두고 버퍼에 입력받은 문자를 어느정도 쌓아둔 뒤 한번에 문자열처럼 보냄
+
+> 조건문 반복문 연습 

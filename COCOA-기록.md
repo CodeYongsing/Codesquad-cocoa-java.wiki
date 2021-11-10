@@ -116,3 +116,7 @@ final 제어자 : 상수(constant)는 값을 저장할 수 있는 공간이지�
 StringTokenizer : 문자열을 지정한 구분자로 쪼개주는 클래스 StringTokenizer(문자열변수, 구분자, true/false)
 
 3번째 인수에 true가 오면 구분자도 토큰으로 취급, false는 생략가능
+
+* InputStream은 바이트 단위로 데이터를 처리
+* InputStreamReader는 char 단위로 데이터를 처리하도록 중개역할
+* BufferedReader는 Stream에 Buffer를 두고 버퍼에 입력받은 문자를 어느정도 쌓아둔 뒤 한번에 문자열처럼 보냄

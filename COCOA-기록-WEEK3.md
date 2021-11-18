@@ -2,10 +2,31 @@
 
 단의 추천으로 HackerRank란 사이트를 알게되었다. 영어로 되어있어서 영어공부까지 되는 중이다.
 
-* scanner.nextLine()
+1. scanner.nextLine()
 
 입력값을 넣을 때 nextInt(),next(), nextDouble() 뒤에 nextLine()을 쓰면 nextLine값이 출력이 안된다
 
 입력 시 엔터값 전까지만 입력을 받고 엔터값은 남아있는데 nextLine()이 이걸 입력으로 처리해서 문제가 생김
 
 nextLine()을 한 줄 더 추가해서 문제해결을 했다.
+
+# Day2
+
+1. printf
+* %b : 불리언 형식으로 출력 (boolean)
+* %d : 10진 정수 형식으로 출력 (decimal)
+* %o : 8진 정수 형식으로 출력 (octal)
+* %x, %X : 16진 정수 형식으로 출력 (hexa-decimal)
+* %f : 부동소수점 형식으로 출력 (floating-point)
+* %e, %E : 지수 표현식 형식으로 출력 (exponent)
+* %c : 문자로 출력 (character)
+* %s : 문자열로 출력 (string)
+```
+Scanner sc=new Scanner(System.in);
+String s1=sc.next();
+int x=sc.nextInt();
+System.out.printf("%-15s%03d%n", s1 , x);
+```
+%-15s : 문자열을 최소 15글자의 출력공간을 확보한다. - 때문에 좌측정렬이 된다 없으면 우측정렬됨
+%03d : 출력공간 3개가 생기고 빈공간이 0으로 채워진다.
+%n : 출력후에 줄바꿈을 해준다.
